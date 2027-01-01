@@ -1,0 +1,24 @@
+{
+  "name": "INNOVIXA",
+  "short_name": "INNOVIXA",
+  "description": "Learn, build and innovate with INNOVIXA.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#030816",
+  "theme_color": "#030816",
+  "icons": [
+    {
+      "src": "assets/innovixa-logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/innovixa-logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
