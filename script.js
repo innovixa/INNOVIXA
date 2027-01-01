@@ -432,3 +432,13 @@ if (motionToggle) {
 
 loadVideos();
 loadProjects();
+
+
+// Register the INNOVIXA offline app shell.
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js").catch(error => {
+      console.warn("INNOVIXA offline support could not be registered:", error);
+    });
+  });
+}
