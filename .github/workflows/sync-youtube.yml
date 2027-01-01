@@ -126,8 +126,26 @@ jobs:
                   namespaces=ns
               )[:10]
 
+              # YouTube redirects regular uploads away from /shorts/;
+              # Shorts remain on the Shorts route. If classification is
+              # unavailable, keep the item as a regular video and log it.
+              video_type = "video"
+              try:
+                  probe = urllib.request.Request(
+                      f"https://www.youtube.com/shorts/{vid}",
+                      headers={"User-Agent": "Mozilla/5.0"},
+                      method="HEAD"
+                  )
+                  with urllib.request.urlopen(probe, timeout=15) as response:
+                      final_url = response.geturl()
+                      if "/shorts/" in final_url:
+                          video_type = "short"
+              except Exception as error:
+                  print("Short classification unavailable for", vid, error)
+
               videos.append({
                   "id": vid,
+                  "type": video_type,
                   "title": title,
                   "published": published,
                   "url": (
