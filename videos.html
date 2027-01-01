@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#040a18">
+  <meta name="description" content="INNOVIXA YouTube videos and Shorts.">
+  <title>Videos and Shorts | INNOVIXA</title>
+  <link rel="icon" type="image/png" href="assets/innovixa-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Manrope:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="circuit" aria-hidden="true"></canvas>
+  <header class="site-header">
+    <a class="brand" href="index.html"><img src="assets/innovixa-logo.png" alt=""><span>INNOVI<b>XA</b></span></a>
+    <button class="menu-toggle" aria-label="Menu" aria-expanded="false">☰</button>
+    <nav id="nav"><a href="index.html">Home</a><a href="videos.html" aria-current=page>Videos</a><a href="projects.html">Projects</a><a href="apps.html">Apps &amp; Games</a><a href="tester.html">Be a tester</a><a href="about.html">About</a><a href="#" id="account">Sign in</a></nav>
+  </header>
+  <main class="wrap">
+    <div class="page-head"><h1>Videos and Shorts</h1><p class="lead">New uploads on the INNOVIXA YouTube channel show up here on their own.</p></div>
+    <div class="tabs"><button data-show="all" aria-pressed="true">All</button><button data-show="video" aria-pressed="false">Videos</button><button data-show="short" aria-pressed="false">Shorts</button></div>
+    <section class="block" data-section="video"><div class="block-head"><h2>Videos</h2></div><div id="videos" class="grid"><div class="empty">Loading</div></div></section>
+    <section class="block" data-section="short"><div class="block-head"><h2>Shorts</h2></div><div id="shorts" class="shorts"><div class="empty">Loading</div></div></section>
+  </main>
+  <footer><div class="wrap"><span>© <span id="year"></span> INNOVIXA. Learn, build, innovate.</span><a href="https://www.youtube.com/@INNOVIXA" target="_blank" rel="noopener">YouTube</a><a href="https://whatsapp.com/channel/0029Vb9S3fqEFeXifUevcA2J" target="_blank" rel="noopener">WhatsApp Channel</a><a href="https://www.instagram.com/innovixaa/" target="_blank" rel="noopener">Instagram</a><a href="privacy.html">Privacy</a><button id="motion" type="button">Pause animations</button></div></footer>
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

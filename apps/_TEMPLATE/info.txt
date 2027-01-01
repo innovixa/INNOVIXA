@@ -1,0 +1,7 @@
+title: My App Name
+type: app
+status: testing
+playstore:
+tester_link:
+
+Describe your app or game here.
